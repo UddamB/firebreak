@@ -7,7 +7,9 @@ if it didn't, it goes back to work.
 
 ![An incident from alert to recovery: agents investigate, the skeptic objects, a human approves, the error rate falls](docs/demo.gif)
 
-Try it in a minute. No API key needed:
+**[Try the live demo](https://thefirebreak.netlify.app)**. It replays recorded runs, and you make the decisions.
+
+Or run the real thing in a minute. No API key needed:
 
 ```bash
 uv sync
