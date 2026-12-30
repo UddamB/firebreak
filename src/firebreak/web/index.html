@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Firebreak: multi-agent incident response</title>
+    <meta name="description" content="Four AI investigators and a skeptic work a production outage. You approve the fix. Built on LangGraph." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body>
+    <header class="bar">
+      <a class="wordmark" href="#/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21V9l4-5 3 4v13zM15 21V8l3-4 4 5v12z" /></svg>
+        Firebreak
+      </a>
+      <nav id="nav" aria-label="Incident"></nav>
+      <p id="mode" class="mode"></p>
+    </header>
+
+    <main id="home" class="home" hidden>
+      <div class="home-lead">
+        <h1>Production is down. Four agents investigate. You hold the keys.</h1>
+        <p>
+          Specialists read metrics, logs, changes and runbooks in parallel. A skeptic tries to break
+          their theory. Nothing touches production until you approve it, and recovery is judged from
+          telemetry, not opinion.
+        </p>
+      </div>
+      <h2 id="pick">Pick an outage</h2>
+      <ul id="scenarios" class="scenarios" aria-labelledby="pick"></ul>
+    </main>
+
+    <main id="incident" hidden>
+      <section class="strip" aria-label="Service level">
+        <div id="headline" class="headline"></div>
+        <div id="sli" class="sli"></div>
+      </section>
+      <div class="room">
+        <section class="flow" aria-label="Graph">
+          <h2>Graph</h2>
+          <div id="graph"></div>
+        </section>
+        <section class="work" aria-label="Investigation">
+          <h2>Investigation</h2>
+          <div id="feed" class="feed"></div>
+        </section>
+        <section class="case" aria-label="Case">
+          <div id="decision"></div>
+          <h2>Hypotheses</h2>
+          <div id="hypotheses"></div>
+        </section>
+      </div>
+      <section id="postmortem" class="postmortem" aria-label="Postmortem"></section>
+    </main>
+
+    <dialog id="drawer" class="drawer" aria-label="Evidence"></dialog>
+    <div id="live" class="sr-only" aria-live="polite"></div>
+    <noscript>Firebreak needs JavaScript to run.</noscript>
+  </body>
+</html>
