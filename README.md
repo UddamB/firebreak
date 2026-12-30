@@ -124,8 +124,8 @@ drives a whole incident through the real `ChatAnthropic` client against a local 
 API, which checks the request format without a key.
 
 `export-demo` records every branch of every scenario, so the static site stays interactive with no
-server. [`pages.yml`](.github/workflows/pages.yml) publishes it to GitHub Pages. To turn that on, set
-**Settings → Pages → Source** to *GitHub Actions*, then push or run the workflow by hand.
+server. [`netlify.toml`](netlify.toml) builds it on Netlify: import the repository there, accept the
+detected settings, and every push to `main` redeploys it.
 
 There's also a container:
 
